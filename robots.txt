@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ethanrsklar.github.io/skylar-pinto/sitemap.xml
